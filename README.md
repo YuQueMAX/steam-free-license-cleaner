@@ -2,7 +2,7 @@
 
 [English](README.md) | [简体中文](README.zh-CN.md)
 
-[![License: MIT-NC](https://img.shields.io/badge/License-MIT--NC-orange.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-blue.svg)](LICENSE)
 
 A zero-dependency static HTML generator that creates a browser script or one-click bookmarklet to batch-remove free game licenses on Steam.
 
@@ -29,4 +29,4 @@ Due to browser CORS and Cookie security policies, a standalone webpage cannot di
 
 ## License
 
-[**MIT-NC** (MIT License with Non-Commercial Restriction)](LICENSE) — free to use, modify, and share for **non-commercial** purposes only. Commercial use requires prior written permission from the copyright holder.
+[**MITNC-1.0** (`LicenseRef-MITNC-1.0`, MIT + NO CLAUDE)](LICENSE) — free to use, modify, and distribute, subject to the Section 2 NO CLAUDE exclusion.

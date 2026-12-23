@@ -2,7 +2,7 @@
 
 [English](README.md) | [简体中文](README.zh-CN.md)
 
-[![License: MIT-NC](https://img.shields.io/badge/License-MIT--NC-orange.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-blue.svg)](LICENSE)
 
 一个纯静态 HTML 工具，用于可视化配置并生成清除 Steam 免费游戏许可（喜加一）的浏览器脚本与一键书签。
 
@@ -29,4 +29,4 @@
 
 ## 开源协议
 
-本项目采用 [**MIT-NC**（MIT + 非商用限制）](LICENSE) 协议。仅限个人学习与非商业用途，未经书面许可禁止用于任何商业目的。
+本项目采用 [**MITNC-1.0**（`LicenseRef-MITNC-1.0`，MIT + NO CLAUDE）](LICENSE) 协议，可自由使用、修改与分发（须遵守第 2 条 NO CLAUDE 排除条款）。
